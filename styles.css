@@ -1,0 +1,39 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    background-color: #ffd000;
+    background-size: cover;
+}
+#board{ /**      波  **/
+    width: 540px;
+    height: 540px;
+    background-color: #55aa00;
+
+    margin: 0 auto;
+    /*媽盡*/
+    display: flex;/*Fit*/
+    flex-wrap: wrap;
+    /*Fit rad*/
+    background-image: url("./img/soil.png");
+    background-size: cover;/*給花*/
+    border: 3px solid #ffdd99;
+    /*波打        沙甩 */
+    border-radius: 25px;
+    /*波打  wait啲日 */
+}
+#board div{/**  波  跌**/
+    width: 180px;
+    height: 180px;
+    background-image: url("./img/pipe.png");
+    background-size: cover;
+}
+#board div img{
+    width: 100px;
+    height: 100px;
+            /*C叻   能*/
+    user-select: none;
+    -moz-user-select: none;
+    -webkit-user-select: none;
+    -webkit-user-drag: none;
+    -ms-user-select: none;
+}
